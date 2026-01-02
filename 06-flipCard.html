@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flip Card</title>
+    <link rel="stylesheet" href="stylesheet-06.css">
+</head>
+
+<body>
+
+    <div class="cont">
+
+        <div class="card" id="front">
+            <h1 class="head">Front Side</h1>
+            <p class="para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Praesentium error voluptate fuga
+                animi pariatur dolores omnis repudiandae, beatae nostrum facere sit odit ullam officia eligendi? Culpa
+                mollitia laborum quae et.</p>
+            <br>
+            <p class="para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Praesentium error voluptate fuga
+                animi pariatur dolores omnis repudiandae, beatae nostrum facere sit odit ullam officia eligendi? Culpa
+                mollitia laborum quae et.</p>
+            <div class="btn" onclick="flipFront()">View more</div>
+
+        </div>
+
+
+        <div class="card" id="back">
+            <h1 class="head">Back Side</h1>
+            <p class="para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Praesentium error voluptate fuga
+                animi pariatur dolores omnis repudiandae, beatae nostrum facere sit odit ullam officia eligendi? Culpa
+                mollitia laborum quae et.</p>
+            <br>
+            <p class="para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Praesentium error voluptate fuga
+                animi pariatur dolores omnis repudiandae, beatae nostrum facere sit odit ullam officia eligendi? Culpa
+                mollitia laborum quae et.</p>
+            <div class="btn" onclick="flipback()">Back</div>
+
+        </div>
+    </div>
+
+
+    <script>
+        let front = document.getElementById("front");
+        let back = document.getElementById("back");
+
+        let flipFront = () => {
+            front.style.zIndex = "5";
+            back.style.zIndex = "10";
+            back.style.transform = "rotateY(0deg)";
+            front.style.transform = "rotateY(-180deg)";
+        }
+        let flipback = () => {
+            front.style.zIndex = "10";
+            back.style.zIndex = "5";
+            back.style.transform = "rotateY(180deg)";
+            front.style.transform = "rotateY(-0deg)";
+        }
+
+
+    </script>
+
+</body>
+
+</html>
