@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+
+    <link rel="stylesheet" href="stylesheet-05.css">
+    <style>
+        .ip-ctrl {
+            position: relative;
+        }
+
+        input {
+            border: 2px solid grey;
+            height: 33px;
+            padding-top: 5px;
+            position: relative;
+            padding-bottom: 5px;
+            font-size: 14px;
+            
+        }
+
+        #form {
+            background-color: #fff;
+        }
+        .ip-ctrl .labell {
+            position: absolute;
+            transform: translateY(-120%) translateX(10px);
+            font-size: 16px;
+            font-weight: 400;
+            color: rgb(55, 54, 54);
+            pointer-events: none;
+            transition: all 0.7s;
+        }
+
+        .ip-ctrl input {
+            background: transparent;
+            padding: 5px 5px 5px 10px;
+            outline: none;
+        }
+
+        .ip-ctrl input:focus~.labell,
+        .ip-ctrl input:not(:placeholder-shown)~.labell {
+            transform: translateY(-245%);
+            left: 10px;
+            background: white;
+            color: purple;
+            padding: 0px 2px;
+            font-weight: 500;
+            font-size: 14px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+        <form action="/" id="form">
+            <h1 class="head">Registration</h1>
+
+            <div class="ip-ctrl">
+
+                <input placeholder="" type="text" name="username" id="username">
+
+
+                <label class="labell" for="username">User Name</label>
+
+
+                <div class="error">
+
+                </div>
+
+            </div>
+
+            <div class="ip-ctrl">
+
+                <input placeholder="" type="text" name="email" id="email">
+
+
+                <label class="labell" for="email">E-mail</label>
+
+
+                <div class="error">
+
+                </div>
+
+            </div>
+
+            <div class="ip-ctrl">
+
+                <input placeholder="" type="password" name="password" id="password">
+
+
+                <label class="labell" for="password">Password</label>
+
+
+                <div class="error">
+
+                </div>
+
+            </div>
+
+            <div class="ip-ctrl">
+
+                <input placeholder="" type="password" name="pass2" id="pass2">
+
+
+                <label class="labell" for="pass2">Confirm Password</label>
+
+
+                <div class="error">
+
+                </div>
+
+            </div>
+
+
+            <button type="submit">Sign Up</button>
+
+
+
+
+
+
+
+
+        </form>
+    </div>
+
+
+    <script src="05-index.js">
+
+
+    </script>
+
+
+
+
+</body>
+
+</html>
