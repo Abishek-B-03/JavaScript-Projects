@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nested DD-02</title>
+    <link rel="stylesheet" href="stylesheet-02.css">
+</head>
+
+<body>
+    <header>
+        <nav class="nav-cont">
+            <div class="logo">LOGO</div>
+            <div class="navLinks">
+                <ul class="list">
+                    <li class="abab"><a href="">Home</a></li>
+                    <li class="abab"><a href="">About</a></li>
+                    <li class="abab">
+                        <a href="">Products</a>
+
+                        <ul class="prod-list">
+                            <li class="prod-ab"><a href="">Item-1</a></li>
+                            <li class="prod-ab"><a href="">Item-2</a></li>
+                            <li class="prod-ab">
+                                <a href="">Item-3</a>
+                                <ul class="item3-dd">
+                                    <li><a href="">3-product</a></li>
+                                    <li><a href="">4-product</a></li>
+                                    <li><a href="">5-product</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                        
+                    </li>
+                    <li class="abab"><a href="">Service</a></li>
+                    <li class="abab"><a href="">Contact</a></li>
+                </ul>
+            </div>
+
+
+            <div class="menu" id="btn">
+                <i class="fa-solid fa-bars" onclick="toggleMenu()"></i>
+            </div>
+
+            <script src="https://kit.fontawesome.com/514d913c42.js" crossorigin="anonymous"></script>
+
+
+
+
+        </nav>
+
+    </header>
+
+
+    <script>
+        var btn = document.getElementsByClassName("menu");
+        var menu = document.getElementById("btn");
+        var lis = document.querySelector(".list");
+        lis.style.maxHeight = "0px";
+        function toggleMenu() {
+
+            if (lis.style.maxHeight == "0px") {
+                lis.style.maxHeight = "350px";
+            } else {
+                lis.style.maxHeight = "0px";
+            }
+
+
+
+
+        }
+        document.addEventListener("click", function (e) {
+            if (!lis.contains(e.target) && !menu.contains(e.target)) {
+                lis.style.maxHeight = "0px";
+            }
+        });
+
+
+
+    </script>
+
+</body>
+
+</html>
