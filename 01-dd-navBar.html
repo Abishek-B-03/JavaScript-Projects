@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DD NavBar-01</title>
+
+    <link rel="stylesheet" href="stylesheet-01.css">
+</head>
+
+<body>
+    <div class="container">
+
+
+        <nav>
+            <div class="logo">Logo</div>
+
+            <div class="menu" id="btn">
+                <i class="fa-solid fa-bars" onclick="toggleMenu()"></i>
+            </div>
+
+            <ul class="list">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#abt">About</a></li>
+                <li><a href="#prod">Product</a></li>
+                <li><a href="#ser">Service</a></li>
+                <li><a href="#cont">Contact</a></li>
+            </ul>
+
+
+
+            <script src="https://kit.fontawesome.com/514d913c42.js" crossorigin="anonymous"></script>
+
+
+        </nav>
+    </div>
+    <br>
+    <section class="section" id="home">
+        <h1 class="sec-head">Home</h1>
+    </section>
+    <section class="section" id="abt">
+        <h1 class="sec-head">About</h1>
+    </section>
+    <section class="section" id="prod">
+        <h1 class="sec-head">Product</h1>
+    </section>
+    <section class="section" id="ser">
+        <h1 class="sec-head">Service</h1>
+    </section>
+    <section class="section" id="cont">
+        <h1 class="sec-head">Contact</h1>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script>
+        var btn = document.getElementsByClassName("menu");
+        var menu = document.getElementById("btn");
+        var lis = document.querySelector(".list");
+        lis.style.maxHeight = "0px";
+        function toggleMenu() {
+
+            if (lis.style.maxHeight == "0px") {
+                lis.style.maxHeight = "300px";
+            } else {
+                lis.style.maxHeight = "0px";
+            }
+
+
+
+
+        }
+        document.addEventListener("click", function (e) {
+            if (!lis.contains(e.target) && !menu.contains(e.target)) {
+                lis.style.maxHeight = "0px";
+            }
+        });
+
+
+
+    </script>
+
+</body>
+
+</html>
