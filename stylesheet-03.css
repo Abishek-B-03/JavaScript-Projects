@@ -1,0 +1,124 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #ff8c8c;
+    font-family: sans-serif;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    background: rgb(255, 0, 0);
+    background-attachment: fixed;
+}
+
+.logo {
+    color: white;
+    font-weight: 700;
+    font-size: 24px;
+    text-align: center;
+    padding: 10px 20px;
+}
+
+.navLinks {
+    list-style: none;
+    display: flex;
+}
+
+
+a {
+    color: rgb(250, 244, 244);
+    font-size: 20px;
+    text-decoration: none;
+    width: 120px;
+    display: block;
+    padding: 10px 10px;
+    text-align: center;
+    font-weight: 500;
+
+}
+
+li {
+    padding: 3px;
+}
+
+li:hover {
+    background-color: #bc0101;
+}
+
+.menuBTN {
+    padding: 0px 20px;
+}
+
+.closeBTN {
+    /* display: none; */
+}
+
+.bars,
+.close {
+    font-size: 30px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: white;
+    cursor: pointer;
+}
+
+.sideNav {
+    height: 100%;
+    position: fixed;
+    top: 0;
+    right: 0;
+    background-color: #ff4b4b;
+    padding-top: 70px;
+    width: 40%;
+    transition: 0.3s ease;
+    display: none;
+}
+
+.closeBTN {
+    position: relative;
+    bottom: 30px;
+    right: -30vw;
+
+
+}
+
+
+
+.sidenavLinks {
+    list-style-type: none;
+
+}
+
+.menuBTN,
+.closeBTN {
+    display: none;
+}
+
+.sidenavLinks li:hover {
+    background-color: inherit;
+}
+
+.sidenavLinks a:hover {
+    color: white;
+    font-weight: 600;
+}
+@media (max-width:700px) {
+    .navLinks {
+        display: none;
+    }
+
+    .menuBTN, .closeBTN {
+        display: block;
+    }
+
+    .sideNav {
+        display: block ;
+    }
+
+
+
+}

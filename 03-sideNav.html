@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SideNav-03</title>
+    <link rel="stylesheet" href="stylesheet-03.css">
+
+
+</head>
+
+<body>
+    <header>
+        <nav class="nav-cont">
+            <div class="logo">LOGO</div>
+
+            <ul class="navLinks">
+                <li><a href="">Home</a></li>
+                <li><a href="">About</a></li>
+                <li><a href="">Product</a></li>
+                <li><a href="">Service</a></li>
+                <li><a href="">Contact</a></li>
+            </ul>
+
+            <!-- responsive side Nav Bar -->
+            <div class="menuBTN">
+                <i class="bars" onclick="openNav()">&#8801;</i>
+            </div>
+
+            <div class="sideNav" id="sn">
+                <div class="closeBTN">
+                    <i class="close" onclick="closeNav()">&#10006;</i>
+                </div>
+                <ul class="sidenavLinks">
+                    <li><a href="">Home</a></li>
+                    <li><a href="">About</a></li>
+                    <li><a href="">Product</a></li>
+                    <li><a href="">Service</a></li>
+                    <li><a href="">Contact</a></li>
+                </ul>
+            </div>
+
+
+
+
+        </nav>
+    </header>
+
+<script>
+    function openNav(){
+        document.getElementById("sn").style.width = "40%";
+    }
+    function closeNav(){
+        document.getElementById("sn").style.width = "0%";
+    }
+
+
+</script>
+
+</body>
+
+</html>
