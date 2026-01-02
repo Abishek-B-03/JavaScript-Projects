@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slider</title>
+    <link rel="stylesheet" href="stylesheet-04.css">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+</head>
+
+<body>
+    <div class="cont">
+
+        <div class="wrapper swiper">
+
+
+            <div class="slider">
+
+                <div class="carousel swiper-wrapper">
+                    <div class="card swiper-slide">
+                        <div class="image">1</div>
+                        <h3 class="nam">UserName</h3>
+                    </div>
+                    <div class="card swiper-slide">
+                        <div class="image">2</div>
+                        <h3 class="nam">UserName</h3>
+                    </div>
+                    <div class="card swiper-slide">
+                        <div class="image">3</div>
+                        <h3 class="nam">UserName</h3>
+                    </div>
+                    <div class="card swiper-slide">
+                        <div class="image">4</div>
+                        <h3 class="nam">UserName</h3>
+                    </div>
+                    <div class="card swiper-slide">
+                        <div class="image">5</div>
+                        <h3 class="nam">UserName</h3>
+                    </div>
+                    <div class="card swiper-slide">
+                        <div class="image">6</div>
+                        <h3 class="nam">UserName</h3>
+                    </div>
+                </div>
+
+                <div class="swiper-pagination"></div>
+                <div class="btn swiper-button-prev"></div>
+                <div class="btn swiper-button-next"></div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+    <script>
+        const swiper = new Swiper('.slider', {
+            loop: true,
+            grabCursor: true,
+            spaceBetween: 20,
+
+            // pagination
+            pagination: {
+                el: '.swiper-pagination',
+                clickable: true,
+                dynamicBullets: true
+            },
+
+            // Navigation arrows
+            navigation: {
+                nextEl: '.swiper-button-next',
+                prevEl: '.swiper-button-prev',
+            },
+
+            breakpoints: {
+                0: {
+                    slidesPerView: 1
+                },
+                720: {
+                    slidesPerView: 2
+                },
+                1024: {
+                    slidesPerView: 3
+                },
+            }
+        });
+
+    </script>
+
+</body>
+
+</html>

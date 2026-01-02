@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(90deg, rgb(69, 89, 130), rgb(192, 183, 188));
+}
+
+.cont {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.image {
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-self: center;
+    background-color: #ff0000;
+    border: 3px solid rgb(0, 0, 0);
+    font-size: 50px;
+    color: white;
+    position: relative;
+    margin-bottom: 50px;
+}
+
+.nam {
+    font-size: 20px;
+    text-align: center;
+    font-weight: 600;
+    color: rgb(255, 255, 255);
+    background: #616161;
+    padding: 10px;
+    border-radius: 10px;
+    border: 3px solid transparent;
+    transition: 0.3s ease;
+
+}
+
+.nam:hover {
+    background: transparent;
+    color: black;
+    backdrop-filter: blur(50px);
+    border: 3px solid rgb(59, 68, 77);
+}
+
+.card {
+    background-color: rgba(204, 255, 208, 0.486);
+    padding: 60px 50px;
+    
+
+}
+
+.slider {
+    overflow: hidden;
+    max-width: 1200px;
+    margin: 0px 80px 50px;
+
+}
+
+.slider .btn {
+    color: black;
+}
+
+.slider .swiper-pagination-bullet {
+    background-color: black;
+    height: 10px;
+    width: 10px;
+    
+}
+
+@media (max-width: 720px) {
+    .slider .btn {
+        display: none;
+    }
+}
+
+
+
+
+
+
+
+
+
