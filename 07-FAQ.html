@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ</title>
+    <link rel="stylesheet" href="stytesheet-07.css">
+</head>
+
+<body>
+    <div class="section">
+
+
+        <h1 class="head">Frequently Asked Questions (FAQs)</h1>
+
+        <div class="faqs">
+
+            <div class="card">
+                <div class="ques">Lorem ipsum dolor sit amet consectetur, adipisicin. ???
+                    <i class="down btn">&#9660;</i>
+                    <i class="up btn">&#9650;</i>
+                </div>
+                <div class="ans">Lorem ipsum dolor sit amet consectetur adipisicing elit. Vero animi magnam impedit
+                    exercitationem sit saepe, illum molestiae neque accusantium voluptatem iure expedita, consectetur
+                    nam est eius. Quidem distinctio nostrum illum.
+                    Ad in id, commodi cumque exercitationem voluptates libero, excepturi vel veniam optio sapiente
+                    aliquid pariatur alias.
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="ques">Lorem ipsum dolor sit amet consectetur, adipisicin. ???
+                    <i class="down btn">&#9660;</i>
+                    <i class="up btn">&#9650;</i>
+                </div>
+                <div class="ans">Lorem ipsum dolor sit amet consectetur adipisicing elit. Vero animi magnam impedit
+                    exercitationem sit saepe, illum molestiae neque accusantium voluptatem iure expedita, consectetur
+                    nam est eius. Quidem distinctio nostrum illum.
+                    Ad in id, commodi cumque exercitationem voluptates libero, excepturi vel veniam optio sapiente
+                    aliquid pariatur alias.
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="ques">Lorem ipsum dolor sit amet consectetur, adipisicin. ???
+                    <i class="down btn">&#9660;</i>
+                    <i class="up btn">&#9650;</i>
+                </div>
+                <div class="ans">Lorem ipsum dolor sit amet consectetur adipisicing elit. Vero animi magnam impedit
+                    exercitationem sit saepe, illum molestiae neque accusantium voluptatem iure expedita, consectetur
+                    nam est eius. Quidem distinctio nostrum illum.
+                    Ad in id, commodi cumque exercitationem voluptates libero, excepturi vel veniam optio sapiente
+                    aliquid pariatur alias.
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="ques">Lorem ipsum dolor sit amet consectetur, adipisicin. ???
+                    <i class="down btn">&#9660;</i>
+                    <i class="up btn">&#9650;</i>
+                </div>
+                <div class="ans">Lorem ipsum dolor sit amet consectetur adipisicing elit. Vero animi magnam impedit
+                    exercitationem sit saepe, illum molestiae neque accusantium voluptatem iure expedita, consectetur
+                    nam est eius. Quidem distinctio nostrum illum.
+                    Ad in id, commodi cumque exercitationem voluptates libero, excepturi vel veniam optio sapiente
+                    aliquid pariatur alias.
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script>
+
+
+
+        let cards = document.querySelectorAll(".card");
+
+
+
+        cards.forEach(card => {
+            let ques = card.querySelector(".ques");
+            let ans = card.querySelector(".ans");
+            let down = ques.querySelector(".down");
+            let up = ques.querySelector(".up");
+
+            down.addEventListener("click", () => {
+
+
+                cards.forEach(otherCard => {
+                    let otherAns = otherCard.querySelector(".ans");
+                    let otherup = otherCard.querySelector(".up");
+                    let otherdown = otherCard.querySelector(".down");
+
+                    otherAns.classList.remove("open");
+                    otherAns.style.maxHeight = "0";
+                    otherdown.style.display = "block";
+                    otherup.style.display = "none";
+                });
+
+                ans.classList.add("open");
+                ans.style.maxHeight = "150px";
+                down.style.display = "none";
+                up.style.display = "block";
+
+
+            });
+
+
+            up.addEventListener("click", () => {
+                ans.classList.remove("open");
+                ans.style.maxHeight = "0";
+                down.style.display = "block";
+                up.style.display = "none";
+            });
+        });
+
+
+
+
+
+
+    </script>
+
+</body>
+
+</html>

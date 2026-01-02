@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 10px;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(45deg, rgb(115, 182, 238), rgb(240, 130, 218), rgb(224, 74, 104));
+}
+
+.section {
+    width: max(120.0rem, 70vw);
+    background: linear-gradient(45deg, rgba(0, 140, 255, 0.61), rgba(255, 0, 204, 0.642), rgb(224, 74, 104));
+    border-radius: 2.4rem;
+}
+
+.section .head {
+    text-align: center;
+    margin-bottom: 3.0rem;
+    margin-top: 1rem;
+    color: white;
+    font-size: 4rem;
+}
+
+.ques {
+    text-align: start;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid black;
+}
+
+.up {
+    display: none;
+}
+
+.btn {
+    padding: 3px;
+    cursor: pointer;
+}
+
+.faqs {
+    background-color: #fff;
+    border-radius: 10px;
+    margin: 20px;
+}
+
+.ans {
+    max-height: 0px;
+    overflow: hidden;
+    transition: all 0.5s;
+}
+
+.ans.open {
+    padding: 10px;
+    border-bottom: 1px solid black;
+    transition: all 0.5s;
+}
+
+.card:hover .ques, .card:hover .ans{
+    background-color: #cbcbcb;
+    
+}
+
+.ques,
+.ans {
+    font-size: 1.8rem;
+}
+
+.faqs .card:last-child .ques {
+    border: none;
+    border-bottom: none;
+}
+
+.faqs .card:last-child .ans.open {
+    border-top: 1px solid black;
+    border-bottom: none;
+
+}
+
+@media (max-width: 720px){
+    html {
+        font-size: 50%;
+    }
+    .section{
+        width: 80vw;
+    }
+}
