@@ -1,0 +1,46 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.head {
+    color: green;
+    font-weight: 600;
+    font-size: 50px;
+}
+
+.head span {
+    color: blue;
+    position: relative;
+}
+
+.head span::after {
+    content: "";
+    width: 3px;
+    background-color: blue;
+    height: 50px;
+    top: 0%;
+    right: -9px;
+    position: absolute;
+    animation: blink 0.7s infinite;
+}
+.head span.stop::after {
+    animation: none;
+}
+
+
+
+
+@keyframes blink {
+    50% {
+        opacity: 0;
+    } 
+}

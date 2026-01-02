@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic text</title>
+    <link rel="stylesheet" href="stylesheet-08.css">
+</head>
+
+<body>
+    <h1 class="head">Nature is <span></span></h1>
+    <script>
+        const head = document.querySelector(".head");
+        const span = document.querySelector("span");
+        let words = ["Beautiful", "Attractive", "Amazing", "Essential", "Everything"];
+        let wordIn = 0;
+        let charIn = 0;
+        isdelete = false;
+
+        let type = () => {
+            let currentWord = words[wordIn];
+            console.log(currentWord)
+            span.textContent = currentWord.substring(0, charIn);
+            if (!isdelete && charIn < currentWord.length) {
+                charIn++;
+                span.classList.add("stop");
+                setTimeout(type, 150);
+            } else if (isdelete && charIn > 0) {
+                charIn--;
+                span.classList.add("stop");
+                setTimeout(type, 50);
+            } else {
+                isdelete = !isdelete;
+                span.classList.remove("stop");
+                if (!isdelete) {
+                    wordIn = (wordIn + 1) % words.length;
+                    setTimeout(type, 1000);
+                } else {
+                    wordIn = wordIn;
+                    setTimeout(type, 2000);
+                }
+            }
+        };
+        type()
+
+
+
+
+
+
+
+
+
+
+
+
+    </script>
+</body>
+
+</html>
